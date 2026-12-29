@@ -1,0 +1,23 @@
+{
+  "name": "Mountain lake",
+  "scene": "lake",
+  "place": { "name": "Bergen", "lat": 60.39, "lon": 5.32, "timezone": "Europe/Oslo" },
+  "units": "celsius",
+  "clock": "24h",
+  "language": "en",
+  "weather": true,
+  "notes": [
+    "The hills are patient. Walk slowly and look twice.",
+    "Small steps still climb the mountain.",
+    "Leave a little room in the day.",
+    { "text": "Rain on the lake is a kind of applause.", "weather": ["rain"] },
+    { "text": "The kettle is on. The road can wait.", "weather": ["snow", "storm"] },
+    { "text": "Enough for today. The light is still on.", "phases": ["night"] }
+  ],
+  "dates": [
+    { "from": "12-31", "to": "01-01", "note": "A clean page.", "effect": "fireworks" },
+    { "from": "05-01", "to": "05-20", "effect": "petals" },
+    { "from": "06-20", "to": "07-05", "effect": "fireflies" },
+    { "from": "10-05", "to": "10-31", "effect": "leaves" }
+  ]
+}

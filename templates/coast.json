@@ -1,0 +1,20 @@
+{
+  "name": "Lighthouse coast",
+  "scene": "coast",
+  "place": { "name": "Hobart", "lat": -42.88, "lon": 147.33, "timezone": "Australia/Hobart" },
+  "units": "celsius",
+  "clock": "12h",
+  "language": "en",
+  "weather": true,
+  "notes": [
+    "The tide does not hurry, and it always arrives.",
+    "Look up. The sea can wait a minute.",
+    { "text": "Somebody left a light on for you.", "phases": ["dusk", "night"] },
+    { "text": "Bad weather makes good stories.", "weather": ["rain", "storm"] }
+  ],
+  "dates": [
+    { "from": "12-31", "to": "01-01", "note": "New year, same sea.", "effect": "fireworks" },
+    { "from": "04-10", "to": "05-10", "effect": "leaves" },
+    { "from": "09-20", "to": "10-10", "effect": "petals" }
+  ]
+}

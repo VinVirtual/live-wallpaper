@@ -1,0 +1,13 @@
+{
+  "name": "live-wallpaper",
+  "version": "0.1.0",
+  "description": "A phone lock screen that follows the time of day, the weather and the date, drawn on the phone by a Scriptable script.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Lashvin Manimaran",
+  "repository": "github:VinVirtual/live-wallpaper",
+  "bin": { "live-wallpaper": "src/cli.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test --test-timeout=60000 \"tests/*.test.mjs\"" },
+  "dependencies": { "@napi-rs/canvas": "^1.2.1" }
+}
