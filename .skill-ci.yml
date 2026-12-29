@@ -1,0 +1,2 @@
+# npm ci downloads the preview package, so the sandboxed test needs the network.
+sandbox: { network: true }
